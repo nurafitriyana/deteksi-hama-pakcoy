@@ -30,7 +30,7 @@ Karena ukuran file gambar dan bobot model yang besar, seluruh dataset serta kelu
   * **YOLOv8:** [Unduh Dataset YOLOv8 di Google Drive](https://drive.google.com/file/d/1DKlgsYaz4S2-AYmKqzFZjWIKO-VeVOEv/view?usp=sharing)
   * **Jumlah Data:** 900 citra (pengambilan multi-sudut *top-down* dan *side view* pada berbagai kondisi pencahayaan).
   * **Format & Anotasi:** Diolah menggunakan Roboflow dalam format YOLO PyTorch (sudah terbagi ke dalam `train`, `valid`, dan `test`).
-* **📁 Folder Hasil Training & Bobot Model (Results):** [Buka Folder Results di Google Drive](GANTI_DENGAN_LINK_FOLDER_RESULTS_ANDA)
+* **📁 Folder Hasil Training & Bobot Model (Results):** 
   * Berisi file bobot model terbaik (`best.pt`, `last.pt`), grafik kurva pelatihan (*loss*, *Precision-Recall*), *Confusion Matrix*, serta contoh hasil prediksi deteksi untuk YOLOv5 dan YOLOv8.
 
 ---
