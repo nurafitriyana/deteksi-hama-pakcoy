@@ -19,6 +19,7 @@ Model dilatih untuk mengenali **3 kelas hama utama** pada tanaman pakcoy:
 │   └── training_yolov8.ipynb     # Notebook pelatihan dan evaluasi YOLOv8
 └── README.md                     # Dokumentasi utama proyek
 
+---
 🔗 Tautan Dataset & Hasil Training (Google Drive)
 Karena ukuran file gambar dan bobot model yang besar, seluruh dataset serta keluaran hasil pelatihan disimpan di Google Drive:
 
