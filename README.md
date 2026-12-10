@@ -30,7 +30,7 @@ Karena ukuran file gambar dan bobot model yang besar, seluruh dataset serta kelu
   * **YOLOv8:** [Unduh Dataset YOLOv8 di Google Drive](https://drive.google.com/file/d/1DKlgsYaz4S2-AYmKqzFZjWIKO-VeVOEv/view?usp=sharing)
   * **Jumlah Data:** 900 citra (pengambilan multi-sudut *top-down* dan *side view* pada berbagai kondisi pencahayaan).
   * **Format & Anotasi:** Diolah menggunakan Roboflow dalam format YOLO PyTorch (sudah terbagi ke dalam `train`, `valid`, dan `test`).
-* **📁 Folder Hasil Training & Bobot Model (Results):** 
+* **📁 Folder Hasil Training & Bobot Model (Results):** [Buka Folder Results di Google Drive](GANTI_DENGAN_LINK_FOLDER_RESULTS_ANDA)
   * Berisi file bobot model terbaik (`best.pt`, `last.pt`), grafik kurva pelatihan (*loss*, *Precision-Recall*), *Confusion Matrix*, serta contoh hasil prediksi deteksi untuk YOLOv5 dan YOLOv8.
 
 ---
@@ -41,6 +41,9 @@ Karena ukuran file gambar dan bobot model yang besar, seluruh dataset serta kelu
 3. Aktifkan akselerasi GPU di Google Colab melalui menu:
    `Runtime` > `Change runtime type` > pilih **T4 GPU**.
 4. Jalankan sel kode secara berurutan dari atas ke bawah. Dataset akan otomatis diunduh dari Google Drive melalui `gdown` dan diekstrak ke direktori `/content/dataset`.
+
+> **💡 Catatan Alternatif (Jika `gdown` Gagal / Limit Kuota):**  
+> Apabila pengunduhan otomatis melalui `gdown` mengalami kendala (seperti batas kuota unduhan Google Drive), Anda dapat membuka tautan dataset di atas, lalu menyalin atau menyimpan salinan file/folder dataset tersebut ke **Google Drive pribadi Anda**. Setelah itu, hubungkan Google Drive ke Colab (`drive.mount('/content/drive')`) dan arahkan perintah `!unzip` ke lokasi penyimpanan file di Drive Anda.
 
 ---
 
