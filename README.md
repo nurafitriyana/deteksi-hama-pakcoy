@@ -36,11 +36,12 @@ Karena ukuran file gambar dan bobot model yang besar, seluruh dataset serta kelu
 ---
 
 ## 🚀 Cara Menjalankan di Google Colab
-1. Buka salah satu file notebook di dalam folder `notebook/` melalui GitHub.
-2. Klik tombol **"Open in Colab"** di bagian atas tampilan notebook.
-3. Aktifkan akselerasi GPU di Google Colab melalui menu:
+1. Buka situs [Google Colab](https://colab.research.google.com/).
+2. Pilih tab **GitHub** pada jendela awal (atau klik menu `File` > `Open notebook` > tab **GitHub**).
+3. Masukkan URL repositori GitHub ini, lalu pilih salah satu file notebook di dalam folder `notebook/` (`training_yolov5.ipynb` atau `training_yolov8.ipynb`).
+4. Aktifkan akselerasi GPU melalui menu:
    `Runtime` > `Change runtime type` > pilih **T4 GPU**.
-4. Jalankan sel kode secara berurutan dari atas ke bawah. Dataset akan otomatis diunduh dari Google Drive melalui `gdown` dan diekstrak ke direktori `/content/dataset`.
+5. Jalankan sel kode secara berurutan dari atas ke bawah. Dataset akan otomatis diunduh dari Google Drive melalui `gdown` dan diekstrak ke direktori `/content/dataset`.
 
 > **💡 Catatan Alternatif (Jika `gdown` Gagal / Limit Kuota):**  
 > Apabila pengunduhan otomatis melalui `gdown` mengalami kendala (seperti batas kuota unduhan Google Drive), Anda dapat membuka tautan dataset di atas, lalu menyalin atau menyimpan salinan file/folder dataset tersebut ke **Google Drive pribadi Anda**. Setelah itu, hubungkan Google Drive ke Colab (`drive.mount('/content/drive')`) dan arahkan perintah `!unzip` ke lokasi penyimpanan file di Drive Anda.
