@@ -15,8 +15,8 @@ Model dilatih untuk mengenali **3 kelas hama utama** pada tanaman pakcoy:
 ## 📂 Struktur Repositori
 ```text
 ├── notebook/
-│   ├── training_yolov5.ipynb     # Notebook pelatihan dan evaluasi YOLOv5
-│   └── training_yolov8.ipynb     # Notebook pelatihan dan evaluasi YOLOv8
+│   ├── TrainingModelYOLOv5_Tugas_Akhir (2).ipynb     # Notebook pelatihan dan evaluasi YOLOv5
+│   └── TrainingModelYOLOv8_Tugas_Akhir (3).ipynb     # Notebook pelatihan dan evaluasi YOLOv8
 └── README.md                     # Dokumentasi utama proyek
 ```
 
